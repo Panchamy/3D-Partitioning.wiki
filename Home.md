@@ -1,2 +1,2 @@
-## Welcome to the data wiki!
+## Welcome to the IFSTTAR-TUD Collaboration Wiki
 
