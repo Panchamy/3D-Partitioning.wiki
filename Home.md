@@ -1,4 +1,4 @@
-## Welcome to the 3D Partitioning Wiki
+## 3D Partitioning
 
 This work is in collaboration with University of Lyon, France and Delft University of Technology, The Netherlands.
 
