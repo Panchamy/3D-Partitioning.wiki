@@ -1,4 +1,3 @@
-## 3D Partitioning
 
 This work is in collaboration with University of Lyon, France and Delft University of Technology, The Netherlands.
 
