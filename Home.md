@@ -1,5 +1,5 @@
 
-This work is in collaboration with University of Lyon, France and Delft University of Technology, The Netherlands.
+This work is in collaboration with Univ. Lyon, IFSTTAR, ENTPE, France and Delft University of Technology, The Netherlands.
 
 An initial study related to this can be found in this paper:
 https://www.researchgate.net/publication/316923747_Spatio-Temporal_Partitioning_of_Transportation_Network_Using_Travel_Time_Data
