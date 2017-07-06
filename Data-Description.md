@@ -1,9 +1,9 @@
 ## Data Format
 
 We have provided the network data of Amsterdam that has been used for 3D partitioning study and processed speed data in three different formats
-* CSV - https://en.wikipedia.org/wiki/Comma-separated_values
-* JSON - https://en.wikipedia.org/wiki/JSON
-* MAT - MATLAB data (binary file for storing variables)
+* **CSV** - https://en.wikipedia.org/wiki/Comma-separated_values
+* **JSON** - https://en.wikipedia.org/wiki/JSON
+* **MAT** - MATLAB data (binary file for storing variables)
 
 All the format contains the same tables with the same variable names and values which is explained in the next section.
 
@@ -14,27 +14,27 @@ There are three tables provided. 2 tables are for the network description - link
 ### Links 
 There are 208 links in the Amsterdam network. In the links table, there are 5 variables for the network description.
 ```
-id         - unique link id number
-o_node     - origin node id of the link
-d_node     - destination node id of the link
-neighbours - link ids of the neighbors of the link
-distance   - pythogoras distance between the origin and destination nodes
+**id**         - unique link id number
+**o_node**     - origin node id of the link
+**d_node**     - destination node id of the link
+**neighbours** - link ids of the neighbors of the link
+**distance**   - pythogoras distance between the origin and destination nodes
 ```
 
 ### Nodes
 
 There are 214 nodes to represent the 208 links. There are 5 variables in the table to represent the node description of the network.
 ```
-id              - unique node id number
-coordinates     - [latitude, longitude] - the geographical position of the given node
-neighbours      - node ids of the nodes thats neighbour to this node
-link_neighbors  - link ids of the links attached to the node
-neighbor_length - number of link neighbours
+**id**              - unique node id number
+**coordinates**     - [latitude, longitude] - the geographical position of the given node
+**neighbours**      - node ids of the nodes thats neighbour to this node
+**link_neighbors**  - link ids of the links attached to the node
+**neighbor_length** - number of link neighbours
 ```
 
 ### Speeds
 This is the processed speed data which gives the speed per link for consecutive time slices for a given day. You can easily reconstruct the 35 3D maps using this table along with the links and nodes table.
 ```
-date  - [dd-mm-yyyy] - date of the day that the speed data is represented 
-speed - this is a vector (list of numbers) representing the traffic speed in m/s for the whole day. The dimension of the vector is (number of links * number of time slices). In our case, this is (208*)
+**date**  - [dd-mm-yyyy] - date of the day that the speed data is represented 
+**speed** - this is a vector (list of numbers) representing the traffic speed in m/s for the whole day. The dimension of the vector is (number of links * number of time slices). In our case, this is (208*)
 ```
