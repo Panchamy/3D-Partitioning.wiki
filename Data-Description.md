@@ -34,10 +34,10 @@ neighbor_length -   number of link neighbours
 ```
 
 ### Speeds
-This is the processed speed data which gives the speed per link for consecutive time slices for a given day. You can easily reconstruct the 35 3D maps using this table along with the links and nodes table.
+This is the processed speed data which gives the speed per link for consecutive time slices for a given day. There are data for 35 days and each day have speed data for 8 hours from 7 am to 3pm with 10 min aggregation. You can easily reconstruct the 35 3D maps using this table along with the links and nodes table.
 ```
 date    -   [dd-mm-yyyy] - date of the day that the speed data is represented 
 speed   -   this is a vector (list of numbers) representing the traffic speed in m/s for 
 the whole day. The dimension of the speed vector is (number of links * number of time 
-slices). In our case, this is (208*)
+slices). In our case, this is (208 * 48). 
 ```
