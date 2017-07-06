@@ -18,8 +18,8 @@ id         -   unique link id number
 o_node     -   origin node id of the link
 d_node     -   destination node id of the link
 neighbors  -   link ids of the neighbors of the link
-distance   -   pythogoras distance between the origin and destination node coordinates which 
-can be found from the nodes table.
+distance   -   pythogoras distance between the origin and destination node coordinates 
+which can be found from the nodes table.
 ```
 
 ### Nodes
