@@ -18,7 +18,8 @@ id         -   unique link id number
 o_node     -   origin node id of the link
 d_node     -   destination node id of the link
 neighbors  -   link ids of the neighbors of the link
-distance   -   pythogoras distance between the origin and destination node coordinates which can be found from the nodes table.
+distance   -   pythogoras distance between the origin and destination node coordinates which 
+can be found from the nodes table.
 ```
 
 ### Nodes
@@ -37,6 +38,6 @@ This is the processed speed data which gives the speed per link for consecutive 
 ```
 date    -   [dd-mm-yyyy] - date of the day that the speed data is represented 
 speed   -   this is a vector (list of numbers) representing the traffic speed in m/s for 
-the whole day. The dimension of the speed vector is (number of links * number of 
-time slices). In our case, this is (208*)
+the whole day. The dimension of the speed vector is (number of links * number of time 
+slices). In our case, this is (208*)
 ```
