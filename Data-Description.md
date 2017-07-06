@@ -24,7 +24,7 @@ which can be found from the nodes table.
 
 ### Nodes
 
-There are 214 nodes to represent the 208 links. There are 5 variables in the table to represent the node description of the network.
+There are 214 nodes to represent the 208 links. There are 5 variables in the table for the node description of the network.
 ```
 id              -   unique node id number
 coordinates     -   [latitude, longitude] - the geographical position of the given node
