@@ -10,6 +10,8 @@ The data can be found in https://github.com/Panchamy/3D-Partitioning.
 
 The data description can be found in https://github.com/Panchamy/3D-Partitioning/wiki/Data-Description
 
+The data is also published in figshare https://doi.org/10.6084/m9.figshare.5198566
+
 ### Acknowledgement
 
 This study has received funding from the European Research Council (ERC) under the European Union’s Horizon 2020 research and innovation program (grant agreement 646592 – MAGnUM project); and the Horizon 2020 SETA project (grant agreement No 688082).
