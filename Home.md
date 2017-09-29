@@ -9,6 +9,7 @@ You can find the data in various format in this repository and (in future) some 
 The data can be found in https://github.com/Panchamy/3D-Partitioning.
 
 The video to explain the 3D maps can be found in https://github.com/Panchamy/3D-Partitioning.
+![](https://github.com/Panchamy/3D-Partitioning/blob/master/3D%20map%20video.gif)
 
 The data description can be found in https://github.com/Panchamy/3D-Partitioning/wiki/Data-Description
 
