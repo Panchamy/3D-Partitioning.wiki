@@ -9,7 +9,7 @@ https://www.nature.com/articles/s41598-017-14237-8
 
 You can find the data in various format in this repository and (in future) some of the base code for the building blocks of 3D partitioning and classification will be published here.
 
-The data can be found in https://github.com/Panchamy/3D-Partitioning.
+The data and code can be found in https://github.com/Panchamy/3D-Partitioning.
 
 Here is a video to explain the 3D maps. It can also be found in https://github.com/Panchamy/3D-Partitioning.
 ![](https://github.com/Panchamy/3D-Partitioning/blob/master/3D%20map%20video.gif)
