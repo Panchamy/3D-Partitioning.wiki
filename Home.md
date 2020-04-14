@@ -1,10 +1,10 @@
 
 This work is in collaboration with Univ. Lyon, IFSTTAR, ENTPE, France and Delft University of Technology, The Netherlands.
 
-An initial study related to this can be found in this paper:
+An initial study of the data preparation can be found in this paper:
 https://journals.sagepub.com/doi/abs/10.3141/2623-11
 
-The complete study can be found in this paper:
+The complete study of the clustering of days using consensus method can be found in this paper:
 https://www.nature.com/articles/s41598-017-14237-8
 
 You can find the data in various format in this repository and (in future) some of the base code for the building blocks of 3D partitioning and classification will be published here.
